@@ -1,7 +1,7 @@
 
 Name:       cvsreport
 Version:    0.3.5
-Release:    9
+Release:    10
 Summary:    Produce CVS activity reports
 License:    GPL
 Group:      System/Servers
